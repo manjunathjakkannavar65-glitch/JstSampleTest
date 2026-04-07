@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-07T11:23:20 IST" name="Default suite" finished-at="2026-04-07T11:23:20 IST" duration-ms="36">
+    <groups>
+    </groups>
+    <test started-at="2026-04-07T11:23:20 IST" name="Default test" finished-at="2026-04-07T11:23:20 IST" duration-ms="36">
+      <class name="P2.CreateOrgTest">
+        <test-method signature="createorgTest()[pri:0, instance:P2.CreateOrgTest@5c6648b0]" started-at="2026-04-07T11:23:20 IST" name="createorgTest" finished-at="2026-04-07T11:23:20 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createorgTest -->
+        <test-method signature="modifyorgTest()[pri:0, instance:P2.CreateOrgTest@5c6648b0]" started-at="2026-04-07T11:23:20 IST" name="modifyorgTest" finished-at="2026-04-07T11:23:20 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- modifyorgTest -->
+      </class> <!-- P2.CreateOrgTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
